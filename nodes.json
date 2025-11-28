@@ -6,7 +6,7 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/start.webp",
-        "description": "Root node of the decision tree",
+        "description": "What are you looking for?",
         "createdAt": "2025-11-28T10:02:39.214Z",
         "updatedAt": "2025-11-28T18:35:58.237Z",
         "__v": 0
