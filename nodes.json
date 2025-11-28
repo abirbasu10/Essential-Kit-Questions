@@ -8,7 +8,7 @@
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/start.webp",
         "description": "What are you looking for?",
         "createdAt": "2025-11-28T10:02:39.214Z",
-        "updatedAt": "2025-11-28T18:35:58.237Z",
+        "updatedAt": "2025-11-28T19:20:49.543Z",
         "__v": 0
     },
     {
@@ -18,9 +18,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/travel.webp",
-        "description": "What is essential for a journey to this destination?",
+        "description": "What is your destination?",
         "createdAt": "2025-11-28T10:02:39.283Z",
-        "updatedAt": "2025-11-28T18:35:58.244Z",
+        "updatedAt": "2025-11-28T19:13:56.433Z",
         "__v": 0
     },
     {
@@ -1782,9 +1782,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/daily-carry-edc.webp",
-        "description": "What compact, crucial items must I carry daily?",
+        "description": "What compact, crucial items you must carry daily?",
         "createdAt": "2025-11-28T10:02:39.916Z",
-        "updatedAt": "2025-11-28T18:35:58.073Z",
+        "updatedAt": "2025-11-28T19:14:47.600Z",
         "__v": 0
     },
     {
@@ -3402,9 +3402,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/home-essentials.webp",
-        "description": "What basic products function across my main living spaces?",
+        "description": "Which room are you seeking to focus on?",
         "createdAt": "2025-11-28T10:02:40.291Z",
-        "updatedAt": "2025-11-28T18:35:58.115Z",
+        "updatedAt": "2025-11-28T19:16:05.273Z",
         "__v": 0
     },
     {
@@ -5022,9 +5022,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/health-wellness.webp",
-        "description": "What supports my overall physical and mental state?",
+        "description": "What is your focus today?",
         "createdAt": "2025-11-28T10:02:40.637Z",
-        "updatedAt": "2025-11-28T18:35:58.113Z",
+        "updatedAt": "2025-11-28T19:16:43.471Z",
         "__v": 0
     },
     {
@@ -6618,9 +6618,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/personal-care.webp",
-        "description": "What is needed for my daily hygiene and grooming routine?",
+        "description": "What is your focus today?",
         "createdAt": "2025-11-28T10:02:41.028Z",
-        "updatedAt": "2025-11-28T18:35:58.205Z",
+        "updatedAt": "2025-11-28T19:17:39.360Z",
         "__v": 0
     },
     {
@@ -8238,9 +8238,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/fitness.webp",
-        "description": "What gear is required for my specific physical activity goals?",
+        "description": "What gear is required for your specific physical activity goals?",
         "createdAt": "2025-11-28T10:02:41.507Z",
-        "updatedAt": "2025-11-28T18:35:58.097Z",
+        "updatedAt": "2025-11-28T19:18:31.599Z",
         "__v": 0
     },
     {
@@ -9450,9 +9450,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/work-productivity.webp",
-        "description": "How do I optimize my setup for focus and efficiency?",
+        "description": "What do you want to focus on?",
         "createdAt": "2025-11-28T10:02:41.736Z",
-        "updatedAt": "2025-11-28T18:35:58.249Z",
+        "updatedAt": "2025-11-28T19:21:36.504Z",
         "__v": 0
     },
     {
@@ -10662,9 +10662,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/education-learning.webp",
-        "description": "What materials are necessary for my current learning environment?",
+        "description": "What materials are necessary for your current learning environment?",
         "createdAt": "2025-11-28T10:02:41.981Z",
-        "updatedAt": "2025-11-28T18:35:58.084Z",
+        "updatedAt": "2025-11-28T19:21:53.826Z",
         "__v": 0
     },
     {
@@ -13902,9 +13902,9 @@
         "type": "action",
         "selectionType": "single",
         "image": "https://cdn.shopify.com/s/files/1/0829/6582/3788/files/clothing-fashion.webp",
-        "description": "What attire is appropriate for the wearer, season, or occasion?",
+        "description": "For whom are you looking to buy for?",
         "createdAt": "2025-11-28T10:02:42.589Z",
-        "updatedAt": "2025-11-28T18:35:58.062Z",
+        "updatedAt": "2025-11-28T19:23:32.704Z",
         "__v": 0
     },
     {
